@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dusk Theme Pack · Sheets preview</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#171721;color:white;font:15px system-ui}header,nav,strong{display:flex;align-items:center;gap:12px}header{padding:18px 3%;flex-wrap:wrap;justify-content:space-between}nav{gap:3px;background:#292938;border-radius:12px;padding:4px}button,a{font:600 14px system-ui;color:#ddd9fa;padding:10px;border:0;background:transparent;border-radius:9px;cursor:pointer}button[aria-pressed=true]{background:#c2afff;color:#221d33}strong{font-size:18px}iframe{width:100%;border:none;flex:1;background:white}body{height:100dvh;display:flex;flex-direction:column}footer{padding:12px 3%;color:#d7d5e4;font-size:13px;line-height:1.6}@media(max-width:700px){a{order:1;font-size:12px;padding:4px}nav{order:2;width:100%;justify-content:space-around}button{font-size:13px;padding:10px 6px}strong{font-size:15px}}
+</style>
+<header><strong><img src="48.png" width="34" alt="">Dusk Theme Pack</strong>
+<nav><button value="off">Off</button><button value="legacy">Legacy</button><button value="grey">Grey</button><button value="dark">Complete Dark</button></nav>
+<a href="Dusk-Theme-Pack.zip" download>Get extension ↓</a></header>
+<iframe title="Editable sample spreadsheet" src="sheet.html"></iframe>
+<footer>Simulated Google Sheets · Click a cell to edit. Changes stay in this tab and reset on refresh.</footer>
+<script>
+const frame=document.querySelector('iframe');
+const buttons=document.querySelectorAll('button');
+let current='grey';
+function show(mode){
+ current=mode;
+ for(const button of buttons) button.setAttribute('aria-pressed',button.value===mode);
+ frame.contentDocument.documentElement.dataset.duskTheme=mode;
+}
+frame.onload=()=>show(current);
+for(const button of buttons) button.onclick=()=>show(button.value);
+show(current);
+</script></html>

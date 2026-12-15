@@ -1,0 +1,29 @@
+<!doctype html><html lang="en" data-dusk-theme="grey"><meta charset="utf-8"><link rel="stylesheet" href="editor.css">
+<style>
+body{margin:0;font:15px Arial;color:#202124;background:white;height:100dvh;display:flex;flex-direction:column}
+#docs-chrome,#docs-sheet-tab-bar{background:white;padding:16px;font-size:18px}
+b{color:#148052}#formula-bar{margin-top:12px;font-size:15px;background:#eef3fa;padding:10px;border-radius:12px}main{overflow:auto;flex:1}
+table{border-collapse:separate;border-spacing:0;width:100%;table-layout:fixed;min-width:1230px}
+td,th{border:solid #dadce0;border-width:0 1px 1px 0;padding:9px;white-space:nowrap;overflow:hidden}
+th{background:#f1f3f4;font-weight:400;font-size:13px}th:first-child{width:30px}tr:first-child th{position:sticky;top:0;z-index:1}
+tr:nth-child(2) td:nth-child(-n+6){background:#b7e5d7;font-weight:bold}td:focus{outline:2px solid #2876e6;outline-offset:-2px}
+#docs-sheet-tab-bar{font-size:14px;border-top:1px solid #ddd;color:#174ea6}
+</style>
+<div id="docs-chrome"><b>▦</b>　Harbor Studio / Spring review<div id="formula-bar"><span id="cell">B5</span>　 │　 <i>fx</i>　 <span id="value"></span></div></div>
+<main><table></table></main><div id="docs-sheet-tab-bar">▤　　Audience growth　▾</div>
+<script>
+const rows=[['Month','Visits','New members','Workshops','Seats filled'],['January','12,000','216','14','82%'],['February','14,000','243','16','86%'],['March','16,000','275','18','91%'],['April','18,000','318','20','94%']];
+const table=document.querySelector('table');
+for(let r=0;r<=40;r++){
+ const tr=table.insertRow();
+ for(let c=0;c<=8;c++){
+ const el=document.createElement(r&&c?'td':'th'),letter=String.fromCharCode(64+c);
+ tr.append(el);
+ el.textContent=!c?r||'':!r?letter:rows[r-1]?.[c-1]||'';
+ if(!r||!c)continue;
+ el.contentEditable='plaintext-only';
+ el.onfocus=el.oninput=()=>{document.querySelector('#cell').textContent=letter+r;document.querySelector('#value').textContent=el.textContent};
+ el.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();table.rows[r+1]?.cells[c].focus()}};
+ }}
+table.rows[5].cells[2].focus({preventScroll:true});
+</script></html>

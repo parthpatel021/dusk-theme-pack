@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Dusk Theme Pack</title>
+<link rel="stylesheet" href="popup.css">
+<header><img src="48.png" width="38" alt=""><h1>Dusk Theme Pack</h1>
+<label class="switch"><input type="checkbox" role="switch" aria-label="Enable theme" disabled><span></span></label>
+</header>
+<nav aria-label="Application">
+<button value="presentation">Slides</button>
+<button value="document">Docs</button>
+<button value="spreadsheets">Sheets</button>
+</nav>
+<fieldset disabled>
+<legend>Editor theme</legend>
+<label><input type="radio" name="theme" value="legacy"><i></i><span>Legacy<small>Dark controls, original canvas</small></span></label>
+<label><input type="radio" name="theme" value="grey"><i></i><span>Grey<small>Soft charcoal throughout</small></span></label>
+<label><input type="radio" name="theme" value="dark"><i></i><span>Complete Dark<small>Black canvas, high contrast</small></span></label>
+</fieldset>
+<footer role="status"></footer>
+<script src="settings.js"></script>
+<script src="popup.js"></script>
+</html>

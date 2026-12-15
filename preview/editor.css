@@ -1,0 +1,29 @@
+@media screen {
+  /* Limit Legacy to outer UI surfaces. Avoid double filtering nested menus. */
+  html[data-dusk-theme="legacy"] :is(#docs-chrome, #docs-header, #docs-toolbar-wrapper,
+    #docs-menubar, .docs-material-gm-ltr .docs-companion-app-switcher-container,
+    .docs-sidebar, .goog-menu, .modal-dialog, #docs-sheet-tab-bar, #formula-bar,
+    .punch-view-speaker-notes) {
+    filter: invert(1) hue-rotate(180deg) contrast(.76) !important;
+  }
+  html[data-dusk-theme="legacy"] :is(#docs-chrome, #docs-header, #docs-toolbar-wrapper,
+    #docs-menubar, .docs-sidebar, .goog-menu, .modal-dialog)
+    :is(#docs-header, #docs-toolbar-wrapper, #docs-menubar, .goog-menu, .modal-dialog) {
+    filter: none !important;
+  }
+  html[data-dusk-theme="legacy"] :is(#docs-editor, #workspace, #filmstrip,
+    .punch-filmstrip-scroll, .punch-view-editor, .kix-appview-editor) {
+    background-color: #292b31 !important;
+  }
+
+  /* At the root the filter also covers canvas pixels and newly opened menus. */
+  html:is([data-dusk-theme="grey"],[data-dusk-theme="dark"]) {
+    background: white !important;
+    filter: invert(1) hue-rotate(180deg) var(--dusk-contrast, contrast(1)) !important;
+  }
+  html[data-dusk-theme="grey"] { --dusk-contrast: contrast(.61); }
+  html:is([data-dusk-theme="grey"],[data-dusk-theme="dark"])
+    :is(img, video, image, .goog-palette-colorswatch, .docs-colorpalette-colorswatch) {
+    filter: hue-rotate(180deg) invert(1) !important;
+  }
+}

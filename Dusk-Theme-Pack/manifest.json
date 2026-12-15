@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Dusk Theme Pack",
+  "version": "1.0.0",
+  "description": "Choose Legacy, Grey or Complete Dark independently in Google Slides, Docs and Sheets.",
+  "permissions": ["storage", "activeTab"],
+  "icons": {"16":"16.png","48":"48.png","128":"128.png"},
+  "action": {"default_title":"Dusk Theme Pack","default_popup":"popup.html"},
+  "content_scripts": [{
+    "matches": [
+      "https://docs.google.com/presentation/*",
+      "https://docs.google.com/document/*",
+      "https://docs.google.com/spreadsheets/*"
+    ],
+    "js": ["settings.js", "editor.js"],
+    "css": ["editor.css"],
+    "run_at": "document_start"
+  }]
+}
