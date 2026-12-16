@@ -7,7 +7,7 @@
 
 Dusk Theme Pack opens on the current editor or defaults to Slides. Choose an app and select a theme. The switch disables that app and remembers its previous theme. Preferences are local to this Chrome profile.
 
-- **Legacy** is the Slides default. It targets menus, toolbars and the surrounding workspace while preserving the slide itself. Google layout changes can leave some controls light.
+- **Legacy** is the Slides default. It uses charcoal panels and pale blue highlights from the [Chromium palette](https://github.com/chromium/chromium/blob/main/ui/gfx/color_palette.h). Slides, document pages and spreadsheet cells retain their original colors. Google layout changes can leave some controls light.
 - **Chrome Dark** is the Docs and Sheets default. It pairs a near-black canvas with graphite toolbars, brighter text and pale blue accents. Existing Grey selections switch automatically.
 - **Complete Dark** turns white surfaces black. Both full-editor modes change the perceived colors of graphics and may lighten already-dark content. Use Legacy or switch off when checking colors.
 

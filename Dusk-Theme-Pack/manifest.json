@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Dusk Theme Pack",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Choose Legacy, Chrome Dark or Complete Dark independently in Google Slides, Docs and Sheets.",
   "permissions": ["storage", "activeTab"],
   "icons": {"16":"16.png","48":"48.png","128":"128.png"},
