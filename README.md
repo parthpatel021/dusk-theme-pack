@@ -2,7 +2,7 @@
 
 Set separate dark themes for Google Slides, Docs, and Sheets.
 
-[Download the Chrome extension](https://github.com/parthpatel021/dusk-theme-pack/releases/latest/download/Dusk-Theme-Pack.zip) · [Local demo](#local-demo) · [Release notes](CHANGELOG.md) · [![Extension checks](https://github.com/parthpatel021/dusk-theme-pack/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/parthpatel021/dusk-theme-pack/actions/workflows/check.yml)
+[Download the Chrome extension](https://raw.githubusercontent.com/parthpatel021/dusk-theme-pack/v1.3.0/preview/Dusk-Theme-Pack.zip) · [Local demo](#local-demo) · [Release notes](CHANGELOG.md) · [![Extension checks](https://github.com/parthpatel021/dusk-theme-pack/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/parthpatel021/dusk-theme-pack/actions/workflows/check.yml)
 
 ![Local Sheets simulation switching between Off, Legacy, Chrome Dark and Complete Dark](docs/demo.gif)
 
