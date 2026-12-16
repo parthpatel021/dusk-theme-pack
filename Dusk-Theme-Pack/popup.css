@@ -27,7 +27,7 @@ label:has(:focus-visible),button:focus-visible {outline:2px solid #ffcf7a;outlin
 i {width:52px;height:38px;background:#353442;border-radius:6px;border:1px solid #595866;padding:10px 5px 4px;position:relative}
 i:before {content:"";position:absolute;top:4px;left:5px;width:3px;height:3px;border-radius:50%;background:#cab6ff;box-shadow:5px 0 #cab6ff,10px 0 #cab6ff}
 i:after {content:"";display:block;height:100%;border-radius:2px;background:linear-gradient(90deg,#a58af4 32%,transparent 32%),#fafaff}
-[value=grey]+i:after {background:linear-gradient(90deg,#ad99de 32%,#565568 32%)}
+[value=grey]+i:after {background:linear-gradient(90deg,#b8c6ee 32%,#1c1c1f 32%)}
 [value=dark]+i:after {background:linear-gradient(90deg,#9274ea 32%,black 32%)}
 small,footer {display:block;color:#bbb8ca;font:12px/1.45 system-ui;margin-top:3px}
 footer {margin-top:15px;text-align:center}

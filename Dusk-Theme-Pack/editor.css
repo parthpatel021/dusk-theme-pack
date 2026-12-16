@@ -19,9 +19,37 @@
   /* At the root the filter also covers canvas pixels and newly opened menus. */
   html:is([data-dusk-theme="grey"],[data-dusk-theme="dark"]) {
     background: white !important;
-    filter: invert(1) hue-rotate(180deg) var(--dusk-contrast, contrast(1)) !important;
+    filter: invert(1) hue-rotate(180deg) contrast(1) !important;
   }
-  html[data-dusk-theme="grey"] { --dusk-contrast: contrast(.61); }
+
+  /* The Sheets grid is painted into a canvas. Apply a single screen filter
+     to its pixels, including text, gridlines, and newly rendered cells. */
+  html[data-dusk-theme="grey"] {
+    filter: invert(1) sepia(.07) hue-rotate(180deg) contrast(.79) !important;
+  }
+
+  /* These source colors pass through the filter above. White becomes near
+     black, with progressively lighter graphite layers for bars and menus. */
+  html[data-dusk-theme="grey"] :is(#docs-chrome, #docs-header, #docs-menubar,
+    #docs-sheet-tab-bar, .docs-sidebar, .goog-menu, .modal-dialog) {
+    background-color: #f5f5f8 !important;
+  }
+  html[data-dusk-theme="grey"] :is(#docs-toolbar-wrapper, #docs-toolbar,
+    #formula-bar, .docs-material-gm-ltr .docs-toolbar-wrapper) {
+    background-color: #e8e9ee !important;
+  }
+  html[data-dusk-theme="grey"] :is(.docs-sheet-active-tab, .goog-menuitem-highlight,
+    .goog-toolbar-button-hover, .goog-toolbar-button-checked) {
+    background-color: #d3dcf5 !important;
+    color: #142255 !important;
+  }
+  html[data-dusk-theme="grey"] :is(#docs-sheet-tab-bar, #docs-header, #formula-bar) {
+    color: #16171a !important;
+  }
+  html[data-dusk-theme="grey"] :is(.waffle-selection-border, .waffle-active-cell) {
+    border-color: #263875 !important;
+  }
+
   html:is([data-dusk-theme="grey"],[data-dusk-theme="dark"])
     :is(img, video, image, .goog-palette-colorswatch, .docs-colorpalette-colorswatch) {
     filter: hue-rotate(180deg) invert(1) !important;
